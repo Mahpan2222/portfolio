@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mahdi Panahi — CV</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<header>
+  <div class="name">Mahdi Panahi</div>
+  <div class="contact">
+    <span>Helsingborg, Sweden</span><span>070&nbsp;449&nbsp;42&nbsp;63</span><span>swemahdi@gmail.com</span><span>mahpan22@student.hh.se</span><span>github.com/Mahpan2222</span><span><a href="https://mahdi-panahi.vercel.app">My Portfolio</a></span>
+  </div>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p>
+    Computer Engineering student at Halmstad University with a completed paid industry thesis at
+    Autoliv and remaining coursework in the programme. Available for full-time work immediately.
+    Co-author of an IEEE conference paper on cryptographic performance for V2X vehicle safety
+    systems, accepted at IEEE ETFA 2026. Comfortable in Linux and Windows environments, Python,
+    and systematic testing and validation of embedded real-time systems. Over three years of
+    part-time work alongside full-time studies.
+  </p>
+</section>
+
+<section>
+  <h2>Publications &amp; research</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">A Micro-benchmark of ECDSA Curves and Ed25519 for Low-Latency V2X Message Authentication</span>
+      <span class="entry-date">2025 – 2026</span>
+    </div>
+    <div class="entry-sub">IEEE ETFA 2026 (Emerging Technologies &amp; Factory Automation), Västerås, Sweden &nbsp;·&nbsp; Status: Accepted</div>
+    <ul>
+      <li>Co-authored with researchers at Halmstad University and Federal University of Rio Grande do Sul, Brazil</li>
+      <li>Supervised by Edison Pignaton de Freitas (Halmstad University &amp; UFRGS, Brazil), Wagner Ourique de Morais and Alexandre dos Santos Roque</li>
+      <li>Benchmarked three elliptic curve cryptographic algorithms (ECDSA secp256r1, brainpoolP256r1, Ed25519) for real-time V2X message authentication</li>
+      <li>Key finding: Ed25519 achieves up to 27,000 signatures per second — fast enough for dense traffic within the strict 100 ms latency limit</li>
+      <li>Implemented using Java Microbenchmark Harness (JMH) and the Bouncy Castle cryptography library</li>
+      <li>Source code: <a href="https://github.com/Mahpan2222">github.com/Mahpan2222</a></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">B.Sc. Computer Engineering — Datateknik</span>
+      <span class="entry-date">2023 – present</span>
+    </div>
+    <div class="entry-sub">Halmstad University (Högskolan i Halmstad), Halmstad</div>
+    <ul>
+      <li>Programme: Dataingenjör inom datateknik — covering embedded systems, sensor fusion, algorithms, computer networks and software development</li>
+      <li>Industry thesis completed in collaboration with Autoliv — see Degree Thesis below</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Degree thesis</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Posture Estimation for Motorcycle Riders — Multi-IMU System</span>
+      <span class="entry-date">Feb – Oct 2026</span>
+    </div>
+    <div class="entry-sub">Autoliv, Sweden &nbsp;·&nbsp; Supervisor: Oscar Amador Molina</div>
+    <ul>
+      <li>Built a real-time posture estimation system using seven IMUs fitted into a motorcycle jacket and helmet</li>
+      <li>Compared Madgwick, Mahony and Extended Kalman Filter algorithms to handle sensor drift and keep orientation accurate over time</li>
+      <li>Validated results against a video-based ground truth built with MediaPipe, measuring accuracy with RMSE of joint angles</li>
+      <li>Was responsible for the full hardware stack — ESP32 microcontrollers, microROS firmware and Wi-Fi data streaming</li>
+      <li>Paid thesis position under a signed agreement with Autoliv — passed in 2026</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Plant &amp; Retail Associate</span>
+      <span class="entry-date">2023 – present</span>
+    </div>
+    <div class="entry-sub">Blomsterlandet, Helsingborg &nbsp;·&nbsp; via Job and Talent</div>
+    <ul>
+      <li>Over three years of part-time work alongside full-time studies, at one of Sweden's largest garden and plant retail chains</li>
+      <li>Day-to-day responsibilities include stock management, customer guidance and keeping the department in good order during busy periods</li>
+      <li>Good working relationships across the team and with management — five managers have offered to act as references</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Restaurant &amp; Service Work</span>
+      <span class="entry-date">2019 – 2023</span>
+    </div>
+    <div class="entry-sub">Multiple employers, Helsingborg area</div>
+    <ul>
+      <li>Worked summers from the age of 17 across various restaurant and service roles — learned to work under pressure and adapt quickly to new teams</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Renovation &amp; Painting Work (seasonal)</span>
+      <span class="entry-date">2020 – 2023</span>
+    </div>
+    <div class="entry-sub">Private clients, Helsingborg area</div>
+    <ul>
+      <li>Took on interior painting and renovation jobs during summers, handling client contact and the work independently from start to finish</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <dl class="rows">
+    <div class="row"><dt>Languages</dt><dd class="accent">Python &nbsp;·&nbsp; Java &nbsp;·&nbsp; C / C++ &nbsp;·&nbsp; PHP &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Bash</dd></div>
+    <div class="row"><dt>Embedded</dt><dd>ESP32 &nbsp;·&nbsp; microROS &nbsp;·&nbsp; IMU integration</dd></div>
+    <div class="row"><dt>Networking</dt><dd>TCP/IP &nbsp;·&nbsp; Wi-Fi data streaming &nbsp;·&nbsp; V2X communication</dd></div>
+    <div class="row"><dt>Algorithms</dt><dd>Extended Kalman Filter &nbsp;·&nbsp; Madgwick &nbsp;·&nbsp; Mahony &nbsp;·&nbsp; Sensor fusion</dd></div>
+    <div class="row"><dt>Machine Learning</dt><dd>Supervised learning &nbsp;·&nbsp; Classification &nbsp;·&nbsp; scikit-learn</dd></div>
+    <div class="row"><dt>Frontend</dt><dd class="accent">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript</dd></div>
+    <div class="row"><dt>Databases</dt><dd>SQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Database design</dd></div>
+    <div class="row"><dt>Tools</dt><dd>Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Git &nbsp;·&nbsp; ROS &nbsp;·&nbsp; MediaPipe</dd></div>
+    <div class="row"><dt>Methods</dt><dd>Testing &amp; validation &nbsp;·&nbsp; Debugging &nbsp;·&nbsp; Agile teamwork &nbsp;·&nbsp; Technical documentation</dd></div>
+  </dl>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <dl class="rows">
+    <div class="row"><dt>Swedish</dt><dd>Fluent — professional working level</dd></div>
+    <div class="row"><dt>English</dt><dd>Fluent — professional working level</dd></div>
+    <div class="row"><dt>Farsi</dt><dd>Native</dd></div>
+  </dl>
+</section>
+
+<section>
+  <h2>References</h2>
+  <div class="ref"><b>Obey</b><span>Department Manager &nbsp;·&nbsp; Blomsterlandet</span></div>
+  <div class="ref"><b>Josefin</b><span>Operations Manager &nbsp;·&nbsp; Blomsterlandet</span></div>
+  <div class="ref"><b>Harald</b><span>Operations Manager &nbsp;·&nbsp; Blomsterlandet</span></div>
+  <div class="ref"><b>Amina</b><span>Manager &nbsp;·&nbsp; Job and Talent</span></div>
+  <div class="ref"><b>Christian Nils</b><span>Product Manager &nbsp;·&nbsp; Autoliv</span></div>
+  <p class="note">Full contact details gladly provided upon request.</p>
+</section>
+
+<div class="footer">
+  <div class="footer-text">
+    <span class="lead">Visit my portfolio online</span>
+    <span class="site">mahdi-panahi.vercel.app</span>
+    <span class="meta">Projects &nbsp;·&nbsp; Research &nbsp;·&nbsp; Downloadable CV</span>
+  </div>
+  <figure class="qr">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAYAAAA5ZDbSAAAAAklEQVR4AewaftIAAARlSURBVO3B0W1bSxYAwfaA6XT+gXRAXv8QODCga16Z0vMOpurHz184trU4trY4trY4tvbgNyrfpWJSuVIxqdxR8RGVqWJSuaNiUvkuFU+LY2uLY2uLY2sP/qDinVS+SsWk8qqKSeVKxaTyqop3UvnI4tja4tja4tjag5tU7qh4VcWkMqlMFXeovKpiUvkqKndUvGpxbG1xbG1xbO3BP0RlqphU7qj4iMoVlani/9Hi2Nri2Nri2NqDf0jFHSrfReVKxb9ocWxtcWxtcWztwU0V30VlqphUrlRMKk8VV1SmiknlXSq+yuLY2uLY2uLY2oM/UPkuKlPFpDJVTCqfpTJVTCpTxaQyVXxE5bssjq0tjq09+E3Fv0Llb6h8lspUMalMFVcq/guLY2uLY2uLY2sPfqMyVUwqVyomlVdVTCp3VEwq76IyVdyh8lRxRWWqmFSuVDwtjq0tjq0tjq39+PkLg8odFVdUporPUrmj4lUqU8WkcqViUvmsijtUpoqnxbG1xbG1xbG1Hz9/4QaVqWJSmSomlaeKSeWOijtUniq+k8pHKq6oXKn4yOLY2uLY2uLY2oO/pHJFZap4UpkqrqhcUfkslaliUrlSMam8S8UVlaniaXFsbXFsbXFs7cEfqEwVk8pUcUXlXVSmis+qmFSmiknljopXqVypmCo+sji2tji2tji29uA3KldUpopJZaqYKj6icqViUrmiMlU8qXyliknlqeJKxaQyqVypeFocW1scW1scW3vwBxWTyqQyVVxR+SyVKypTxaTyVHGHyh0qU8V/YXFsbXFs7cfPXxhU7qi4ojJVvIvKHRU7UJkqPrI4trY4trY4tvbgzVSmiknlIxWTylRxpeKrqPyNiieVOyo+a3FsbXFsbXFs7cFvKiaVOyquVDypXKmYVKaKSeVKxZPKHRVXVD6rYlKZVD5rcWxtcWxtcWztwW9UpopJZVK5UjGpPFVMKneoTBXvUvFdVKaKSWWqeNXi2Nri2Nri2NqD31T8jYorFR+pmFSuVEwqU8VnqUwVd1S8quKrLI6tLY6tLY6tPfgDlXdSeaqYVO5QmSomlaniXVSuqLxK5assjq0tjq0tjq39+PkL/wiVqWJSmSquqHyk4orKlYpJZap4lco7VTwtjq0tjq0tjq09+I3Kd6m4ojJVXFG5UvGqikllUrlD5anijopJZar4yOLY2uLY2oM/qHgnlc9SmSqmis9SmSqmiisqVyq+ispU8bQ4trY4trY4tvbgJpU7Kl5VMam8k8qrVKaKO1Q+q2JSmSpetTi2tji2tji29uAfovI3VP4rFZPKVPGkckVlqriiMlU8LY6tLY6tLY6tPfg/UnGl4rNUpoo7VKaKV1VcUZkqXrU4trY4trY4tvbgpoqvUnGHylRxReUjFe+kMlV8ROVKxaQyVXxkcWxtcWxtcWztwR+ofBeVqWJSuaIyVXykYlKZKiaVd6mYVKaKd1kcW1scW1scW/vx8xeObS2OrS2Orf0PXX8d1Gi4pegAAAAASUVORK5CYII=" alt="QR code linking to mahdi-panahi.vercel.app">
+    <figcaption>Scan to open</figcaption>
+  </figure>
+</div>
+
+</body>
+</html>
